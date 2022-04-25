@@ -1,5 +1,5 @@
 
-This page contains the implementation details for `P0 compiler - Exception handling`. The code is inside the [P0 folder](https://gitlab.cas.mcmaster.ca/cs4tb3-winter22/group-12/-/tree/master/P0) in our repo.
+This page contains the implementation details for `P0 compiler - Exception handling`. The code is inside the [P0 folder](https://github.com/lim147/P0-exception/tree/master/P0) in our repo.
 
 
 **The Project is based on the `P0` in Chapter 05's JHub directory.**
@@ -79,7 +79,7 @@ To implement this grammar:
 
 ### Change in `CGwat`
 
-CGwat is updated with functions to translate P0 structures to WebAssembly exceptions. The **translation scheme** is available [here](https://gitlab.cas.mcmaster.ca/cs4tb3-winter22/group-12/-/wikis/Usage#translation-scheme).
+CGwat is updated with functions to translate P0 structures to WebAssembly exceptions. The **translation scheme** is available [here](https://github.com/lim147/P0-exception/wiki/Usage#translation-scheme).
 
 - Declare exception tags:
     ```python
@@ -137,7 +137,7 @@ In our project, we handle three common errors `Index out of bound`, `Division by
 | 112  | Mod by 0 | `zeromod` |
 
 
-**More details are available [here](https://gitlab.cas.mcmaster.ca/cs4tb3-winter22/group-12/-/wikis/Usage#implicit-exceptions).**
+**More details are available [here](https://github.com/lim147/P0-exception/wiki/Usage#implicit-exceptions).**
 
 
 
