@@ -5,8 +5,6 @@ This page contains the implementation details for `P0 compiler - Exception handl
 **The Project is based on the `P0` in Chapter 05's JHub directory.**
 
 
-[[_TOC_]]
-
 ### Change in `SC`
 - The following symbols are defined: `THROW`, `TRY`, `CATCH`, `INDEXOUTOFBOUND`, `ZERODIV`, `ZEROMOD` (the last three are the pre-defined exception constants for implicit exception handling)
 
