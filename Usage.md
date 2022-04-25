@@ -5,7 +5,7 @@ This page introduces how to run our project. It contains the set up of the runni
 ### Environment:
 P0 compiler with exception handling is implemented with python and wabt. To run it, you will need to have the latest version(i.e. `1.0.28`) of wabt, as well as python3, installed.
 
-- Option 1: `4TB3 Jupyter Hub` server has set up the proper environment, so you can simply upload the whole 'P0' folder from our repo to `4TB3 Jupyter Hub`. Then run the code in [testing](https://gitlab.cas.mcmaster.ca/cs4tb3-winter22/group-12/-/wikis/Testing) to see how exceptions are handled in our project.
+- Option 1: `4TB3 Jupyter Hub` server has set up the proper environment, so you can simply upload the whole 'P0' folder from our repo to `4TB3 Jupyter Hub`. Then run the code in [testing](https://github.com/lim147/P0-exception/wiki/Testing) to see how exceptions are handled in our project.
 
 - Option 2: Install the latest wabt on your local machine following the steps available https://github.com/WebAssembly/wabt ; make sure you also have python 3 and jupyter-notebook installed. Then you can run 'P0' the same way as above.
 
@@ -15,8 +15,8 @@ P0 compiler with exception handling is implemented with python and wabt. To run 
 - Use `runwasm(filename.wasm)` to run it. Only `runwasm` supports exception handling, other two functions `runwasmer` and `runpywasm` do not support exception handling.
 
 ### How Exceptions are handled:
-- The complete interface examples are available in [P0.P0_Interface_Tests](https://gitlab.cas.mcmaster.ca/cs4tb3-winter22/group-12/-/blob/master/P0/P0_Interface_Test.ipynb) notebook.
-- The implementation details can be seen in [Implementation](https://gitlab.cas.mcmaster.ca/cs4tb3-winter22/group-12/-/wikis/Implementation) wiki page.
+- The complete interface examples are available in [P0.P0_Interface_Tests](https://github.com/lim147/P0-exception/blob/master/P0/P0_Interface_Test.ipynb) notebook.
+- The implementation details can be seen in [Implementation](https://github.com/lim147/P0-exception/wiki/Implementation) wiki page.
 
 
 
